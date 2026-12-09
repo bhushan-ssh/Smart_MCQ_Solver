@@ -2,8 +2,6 @@
 
 **Deep Learning & Generative AI Project**
 
-
-
 ---
 
 ## Overview
